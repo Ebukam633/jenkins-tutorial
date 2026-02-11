@@ -19,7 +19,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 // Deploy step (dummy for now)
-                sh 'echo "Deploying application..."'
+                sh 'echo "Deploying application...."'
             }
         }
     }
